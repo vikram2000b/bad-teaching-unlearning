@@ -1,6 +1,0 @@
-kd_tau_class/data/cifar-10-python.tar.gz filter=lfs diff=lfs merge=lfs -text
-kd_tau_sample/data/cifar-10-python.tar.gz filter=lfs diff=lfs merge=lfs -text
-*.tar.gz filter=lfs diff=lfs merge=lfs -text
-*.sh filter=lfs diff=lfs merge=lfs -text
-*.zip filter=lfs diff=lfs merge=lfs -text
-.tar.gz filter=lfs diff=lfs merge=lfs -text
